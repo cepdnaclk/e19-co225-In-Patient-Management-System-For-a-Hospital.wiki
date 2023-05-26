@@ -15,16 +15,16 @@
 
 
 ## ARCHITECTURALLY SIGNIFICANT USE CASES
-![Use cases drawio (2)](https://github.com/lahirumenik/e19-co225-In-patient-Management-System-for-a-Hospital/assets/115687865/63ff0dfa-47c6-41a4-822b-13dcdfa6c2be)
+![Use cases drawio (4)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/08cda70b-d585-437b-8052-2ae0a5d65023)
 
 ## HIGH LEVEL SOFTWARE ARCHITECTURE
 ![Untitled Diagram drawio (2)](https://github.com/lahirumenik/e19-co225-In-patient-Management-System-for-a-Hospital/assets/115687865/92686947-a8f1-4a78-b436-e76350e14038)
 
 ## DATA FLOW
-![Data_flow drawio (1)](https://github.com/lahirumenik/e19-co225-In-patient-Management-System-for-a-Hospital/assets/115687865/e30e1520-949f-4ac3-86e7-04d7d280e1c5)
+![Data_flow drawio (2)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/304e6b07-3aa8-4bca-92e5-678be95c1630)
 
 ## CONTROL FLOW
-![Control flow](https://github.com/lahirumenik/e19-co225-In-patient-Management-System-for-a-Hospital/assets/115687865/b3e179d8-cfbc-48ac-b4c3-5de87695fbfe)
+![Control flow drawio (1)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/a814478d-9f56-40f2-8715-d792805c9d75)
 
 
 
