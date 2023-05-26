@@ -1,5 +1,6 @@
- # In Patient Management System For a Hospital- Web Application
-![Top-8-Benefits-of-Having-A-Smart-Hospital-Management-System](https://github.com/lahirumenik/In-patient-Management-System-for-a-Hospital/assets/115687865/7cb6f38a-02fe-4f00-a2ba-b4f9d15c6792)
+# In Patient Management System For a Hospital- Web Application
+![Top-8-Benefits-of-Having-A-Smart-Hospital-Management-System](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/bcc89b84-634d-4d8b-9a26-df1dd95158d6)
+
 ### In most hospitals, old file systems are used to keep the track of patient's information. Our aim is to replace that with smart management system which will provide many benefits to whole medical staff and patients including their care givers.
 
 ## ADVANTAGES
