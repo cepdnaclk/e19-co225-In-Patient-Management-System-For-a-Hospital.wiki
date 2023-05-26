@@ -32,9 +32,11 @@
 
 
 ## TECHNOLOGY STACK
+![Screenshot 2023-05-26 132851](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/5b4df2ee-3623-494b-aef7-1358508d034a)
 
-#### * Back End : Spring boot
-#### * Front End: Html, CSS, Bootstrap, JavaScript
-#### * Database: MYSQL
-#### * Data access layer: SQL queries
+
+#### * Back End : Spring boot, MYSQL, JSP
+#### * Front End: react, Bootstrap, JavaScript
+#### * Testing: Selenium
+#### * Project management: Notion
 
