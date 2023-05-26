@@ -19,7 +19,8 @@
 ![Use cases drawio (4)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/08cda70b-d585-437b-8052-2ae0a5d65023)
 
 ## HIGH LEVEL SOFTWARE ARCHITECTURE
-![Untitled Diagram drawio (2)](https://github.com/lahirumenik/e19-co225-In-patient-Management-System-for-a-Hospital/assets/115687865/92686947-a8f1-4a78-b436-e76350e14038)
+![high level software architecture](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/c5b920d4-51fd-4566-8267-aeecff8da1fb)
+
 
 ## DATA FLOW
 ![Data_flow drawio (2)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/304e6b07-3aa8-4bca-92e5-678be95c1630)
