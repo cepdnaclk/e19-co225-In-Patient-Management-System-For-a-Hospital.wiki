@@ -43,8 +43,8 @@ In most hospitals, old file systems are used to track patient information. Our a
 ![Picture2](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115540212/1b29e54d-7590-46d2-ba87-5dc68592532d)
 
 
-* Back End: Spring boot, MYSQL, JSP
-* Front End: react, Bootstrap, JavaScript
-* Testing: Selenium
+* Back End: Spring boot, MYSQL, JWT, Spring security
+* Front End: react, tailwind CSS, JavaScript, Nivo, Formik, Yup, Material UI
+* Testing: Spring Mockito
 * Project management: Notion
 
