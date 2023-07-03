@@ -32,8 +32,9 @@
 
 
 
-## TECHNOLOGY STACK
-![Screenshot 2023-05-26 132851](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/5b4df2ee-3623-494b-aef7-1358508d034a)
+# Tech Stack
+
+![Picture2](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115540212/1b29e54d-7590-46d2-ba87-5dc68592532d)
 
 
 * Back End: Spring boot, MYSQL, JSP
