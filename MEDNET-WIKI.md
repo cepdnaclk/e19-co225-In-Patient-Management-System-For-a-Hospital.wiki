@@ -28,8 +28,6 @@ In most hospitals, old file systems are used to track patient information. Our a
 ## Data Flow
 ![Data_flow drawio (2)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/304e6b07-3aa8-4bca-92e5-678be95c1630)
 
-## Control Flow
-![Control flow drawio (1)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/a814478d-9f56-40f2-8715-d792805c9d75)
 
 
 
