@@ -21,12 +21,7 @@ In most hospitals, old file systems are used to track patient information. Our a
 ## Who Can Use MEDNET
 ![Picture4](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115540212/484a4d8c-f15a-48c5-8617-14b17520f880)
 
-## Architecturally Significant Use Cases
-![Use cases drawio (4)](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/08cda70b-d585-437b-8052-2ae0a5d65023)
 
-
-## High-level Architecture
-![High level drawio](https://github.com/cepdnaclk/e19-co225-In-Patient-Management-System-For-a-Hospital/assets/115687865/098e4a78-4c36-4620-811d-a4f19b60eb18)
 
 
 
