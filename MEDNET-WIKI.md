@@ -7,6 +7,11 @@ MEDNET is a web application designed to streamline and enhance the process of pa
 ## Our Aim
 In most hospitals, old file systems are used to track patient information. Our aim is to replace that with a smart management system that will provide many benefits to the whole medical staff and patients including their caregivers.
 
+## Additional features
+Mail service to alert medical officers.<br>
+Role based Authentication System<br>
+Secure sensitive data using Authorization and encodings
+
 ## Why MEDNET is Special
 * No papers at all
 * Past medical history of a patient can be viewed efficiently. Thereby can predict better treatments for the patient according to his record.
